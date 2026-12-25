@@ -17,11 +17,11 @@ const teks = Instrument_Sans({ subsets: ["latin"], variable: "--font-teks" });
 export const metadata: Metadata = {
   metadataBase: domainSitus ? new URL(domainSitus) : undefined,
   title: {
-    default: `${situs.nama}: belajar coding dan AI dari nol lewat proyek nyata`,
+    default: `${situs.namaLengkap}: belajar coding dan AI dari nol`,
     template: `%s | ${situs.nama}`,
   },
   description: situs.deskripsi,
-  openGraph: { siteName: situs.nama, locale: "id_ID", type: "website" },
+  openGraph: { siteName: situs.namaLengkap, locale: "id_ID", type: "website" },
 };
 
 const namaProgram = Object.fromEntries(daftarProgram.map((p) => [p.slug, p.nama]));

@@ -11,7 +11,8 @@ export function Footer() {
       <div className="wadah grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
         <div>
           <Logo />
-          <p className="mt-2 max-w-xs text-white/80">Belajar coding dan AI dari nol lewat proyek nyata.</p>
+          <p className="mt-3 font-semibold">{situs.namaLengkap}</p>
+          <p className="mt-1 max-w-xs text-white/80">Belajar coding dan AI dari nol lewat proyek nyata.</p>
         </div>
         <nav aria-label="Menu bawah">
           <h2 className="font-sans text-base font-semibold tracking-normal">Halaman</h2>

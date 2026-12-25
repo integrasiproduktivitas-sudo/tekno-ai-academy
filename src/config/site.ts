@@ -11,8 +11,9 @@ export const PERLU_DIISI = "[PERLU DIISI]";
 
 export const situs = {
   nama: "Tekno AI Academy",
+  namaLengkap: "Tekno AI Academy by Link Productive",
   deskripsi:
-    "Sekolah coding dan AI untuk kerja dan bisnis. Belajar dari nol lewat proyek nyata, bersama mentor, online maupun offline.",
+    "Sekolah coding dan AI dari Link Productive untuk kerja dan bisnis. Belajar dari nol lewat proyek nyata, bersama mentor, online maupun offline.",
   /** Alamat sementara dari Vercel. Ganti bila domain sendiri sudah siap (tanpa garis miring di akhir). */
   domain: "https://tekno-ai-academy.vercel.app",
 

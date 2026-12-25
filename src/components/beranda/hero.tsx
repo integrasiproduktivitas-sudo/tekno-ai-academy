@@ -6,6 +6,7 @@ import fotoPraktik from "../../../public/foto/praktik-di-kelas.jpg";
 import fotoMentor from "../../../public/foto/sesi-mentor.jpg";
 import { Potret } from "@/components/alumni/potret";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
+import { situs } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
 import { cn } from "@/lib/utils";
 
@@ -37,6 +38,12 @@ export function Hero() {
           <p className="mt-5 max-w-lg text-lg text-perak">
             Untuk karyawan, pemilik usaha, mahasiswa, dan tim pabrik. Anda berlatih dengan pekerjaan
             sungguhan, didampingi mentor.
+          </p>
+          <p className="mt-5 text-lg font-semibold">
+            {situs.nama} by{" "}
+            <a href={situs.induk.url} target="_blank" rel="noopener noreferrer" className="inline-block py-2 text-terang underline underline-offset-4">
+              {situs.induk.nama}
+            </a>
           </p>
           <TombolWhatsApp className="mt-7 hidden lg:inline-flex" />
         </div>
