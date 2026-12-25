@@ -47,6 +47,7 @@ export const situs = {
 
   menu: [
     { label: "Program", href: "/program" },
+    { label: "Panduan AI", href: "/panduan-ai" },
     { label: "Alumni", href: "/alumni" },
     { label: "Untuk Perusahaan", href: "/perusahaan" },
     { label: "Tentang", href: "/tentang" },
