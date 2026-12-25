@@ -21,6 +21,10 @@ export const faqUmum: Faq[] = [
     jawab: "Tanyakan lewat WhatsApp. Kami jelaskan biaya program yang Anda minati, dan konsultasinya gratis.",
   },
   {
+    tanya: "Apakah ada kelas percobaan?",
+    jawab: "Ada pelatihan gratis dengan tempat terbatas setiap minggu. Tanyakan jadwal terdekatnya lewat WhatsApp.",
+  },
+  {
     tanya: "Berapa lama belajarnya, dan kapan mulai?",
     jawab: "Durasi dan jadwal kelas terdekat kami sampaikan lewat WhatsApp. Sebutkan program dan format yang Anda inginkan.",
   },

@@ -3,15 +3,16 @@ import Image from "next/image";
 import { Suspense } from "react";
 import foto from "../../../public/foto/presentasi-usaha.jpg";
 import { PenyaringAlumni, TampilanAlumni } from "@/components/alumni/penyaring-alumni";
+import { VideoAlumni } from "@/components/alumni/video-alumni";
 import { Ajakan } from "@/components/beranda/ajakan";
 import { domainSitus } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
 import { daftarProgram } from "@/data/program";
 
 export const metadata: Metadata = {
-  title: "Cerita proyek alumni",
+  title: "Alumni dan proyeknya",
   description:
-    "Proyek yang dikerjakan alumni bersama mitra UMKM: website, administrasi, keuangan, produksi, mutu, dan keselamatan kerja.",
+    "Kenali alumni Tekno AI Academy dan proyek mereka bersama mitra UMKM: website, administrasi, keuangan, produksi, mutu, dan keselamatan kerja.",
   alternates: domainSitus ? { canonical: "/alumni" } : undefined,
 };
 
@@ -27,8 +28,8 @@ export default function HalamanAlumni() {
         <div className="lg:pb-14">
           <h1 className="text-[2.6rem] leading-[1.08] font-extrabold sm:text-6xl">Mereka belajar dari usaha yang nyata</h1>
           <p className="mt-5 max-w-xl text-lg text-muted-foreground">
-            Alumni mendampingi mitra UMKM dan mengerjakan kebutuhan mereka. Cerita di sini kami rangkum per bidang.
-            Nama, foto, dan tempat kerja baru kami tampilkan setelah alumni mengizinkan.
+            Alumni mendampingi mitra UMKM dan mengerjakan kebutuhan mereka. Lihat siapa mereka, apa yang dikerjakan,
+            dan tempat mereka berkarier atau magang setelahnya.
           </p>
         </div>
         <Image
@@ -43,6 +44,7 @@ export default function HalamanAlumni() {
       <Suspense fallback={<TampilanAlumni kelompok={kelompok} />}>
         <PenyaringAlumni kelompok={kelompok} />
       </Suspense>
+      <VideoAlumni />
       <Ajakan />
     </>
   );

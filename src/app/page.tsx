@@ -6,6 +6,7 @@ import { EmpatProgram } from "@/components/beranda/empat-program";
 import { BagianFaq } from "@/components/beranda/faq";
 import { Hero } from "@/components/beranda/hero";
 import { PilihProfesi } from "@/components/beranda/pilih-profesi";
+import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { DataTerstruktur } from "@/components/data-terstruktur";
 import { domainSitus } from "@/config/site";
 import { faqUmum } from "@/data/faq";
@@ -24,6 +25,7 @@ export default function Beranda() {
       <EmpatProgram />
       <CaraBelajar />
       <CeritaAlumni />
+      <PelatihanGratis />
       <BagianFaq daftar={faqUmum} />
       <Ajakan />
     </>

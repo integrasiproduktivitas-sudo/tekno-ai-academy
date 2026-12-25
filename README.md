@@ -7,7 +7,7 @@ Website Tekno AI Academy, bagian dari ekosistem Link Productive.
 | WhatsApp, email, alamat, medsos, domain, menu | `src/config/site.ts` |
 | Program, biaya, durasi, jadwal, mentor | `src/data/program.ts` |
 | Profesi dan program yang cocok | `src/data/profesi.ts` |
-| Cerita alumni dan izinnya | `src/data/alumni.ts` |
+| Alumni dan video alumni | `src/data/alumni.ts`, foto di `public/foto/alumni/` |
 | FAQ | `src/data/faq.ts` |
 | Isi halaman Untuk Perusahaan | `src/data/perusahaan.ts` |
 | Foto | `public/foto/` |

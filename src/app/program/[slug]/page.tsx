@@ -7,6 +7,7 @@ import { Ajakan } from "@/components/beranda/ajakan";
 import { ContohInspeksi, ContohKantor, ContohPrompt, ContohWebsite } from "@/components/beranda/contoh-latihan";
 import { BagianFaq } from "@/components/beranda/faq";
 import { DataTerstruktur } from "@/components/data-terstruktur";
+import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
 import { domainSitus, sudahDiisi } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
@@ -134,7 +135,7 @@ export default async function DetailProgram({ params }: Props) {
             </ul>
             {daftarAlumni.some((a) => a.program === p.slug) && (
               <Link href={`/alumni?program=${p.slug}`} className="mt-3 inline-flex min-h-11 items-center gap-1.5 font-semibold text-biru underline-offset-4 hover:underline">
-                Lihat proyek alumni <ArrowRight aria-hidden className="size-4" />
+                Lihat alumni program ini <ArrowRight aria-hidden className="size-4" />
               </Link>
             )}
           </div>
@@ -145,6 +146,26 @@ export default async function DetailProgram({ params }: Props) {
         </div>
       </section>
 
+      <section aria-labelledby="judul-didapat" className="wadah pt-16 lg:pt-24">
+        <div className="grid gap-8 lg:grid-cols-[1fr_1.7fr] lg:gap-14">
+          <h2 id="judul-didapat" className="text-4xl sm:text-5xl">Yang Anda terima</h2>
+          <ul className="grid gap-x-10 sm:grid-cols-2">
+            {p.didapat.map((d) => <li key={d} className="border-t py-4 text-lg font-medium">{d}</li>)}
+          </ul>
+        </div>
+        <div className="mt-10 grid grid-cols-2 gap-1.5 sm:grid-cols-3 sm:gap-2">
+          {p.galeri.map((g) => (
+            <Image
+              key={g.alt}
+              src={g.src}
+              alt={g.alt}
+              sizes="(min-width: 1152px) 360px, (min-width: 640px) 33vw, 100vw"
+              className="aspect-[4/3] w-full object-cover object-[50%_75%] first:col-span-2 sm:first:col-span-1"
+            />
+          ))}
+        </div>
+      </section>
+
       <BagianFaq
         daftar={[
           ...p.faq,
@@ -152,7 +173,9 @@ export default async function DetailProgram({ params }: Props) {
         ]}
       />
 
-      <nav aria-labelledby="judul-lain" className="wadah pb-16 lg:pb-24">
+      <PelatihanGratis />
+
+      <nav aria-labelledby="judul-lain" className="wadah py-16 lg:py-24">
         <h2 id="judul-lain" className="text-2xl">Program lain</h2>
         <ul className="mt-4">
           {daftarProgram.filter((l) => l.slug !== p.slug).map((l) => (

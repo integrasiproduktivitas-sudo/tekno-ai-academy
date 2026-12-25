@@ -1,5 +1,12 @@
 import type { StaticImageData } from "next/image";
 import fotoKantor from "../../public/foto/latihan-kantor.jpg";
+import fotoBesar from "../../public/foto/kelas-besar.jpg";
+import fotoMeja from "../../public/foto/kelas-proyek.jpg";
+import fotoMandiri from "../../public/foto/latihan-mandiri.jpg";
+import fotoPraktik from "../../public/foto/praktik-di-kelas.jpg";
+import fotoPresentasi from "../../public/foto/presentasi-usaha.jpg";
+import fotoRuang from "../../public/foto/ruang-praktik.jpg";
+import fotoDiskusi from "../../public/foto/diskusi-tim.jpg";
 import fotoKelas from "../../public/foto/kelas-laptop.jpg";
 import fotoMentor from "../../public/foto/sesi-mentor.jpg";
 import fotoWebsite from "../../public/foto/praktik-website.jpg";
@@ -28,6 +35,10 @@ export type Program = {
   hasil: string[];
   faq: Faq[];
   foto: { src: StaticImageData; alt: string };
+  /** Bahan yang diterima peserta. */
+  didapat: string[];
+  /** Tiga foto suasana kelas. */
+  galeri: { src: StaticImageData; alt: string }[];
   format: FormatBelajar[];
   biaya: string;
   durasi: string;
@@ -66,6 +77,17 @@ export const daftarProgram: Program[] = [
       { tanya: "Apa bedanya dengan AI for Office & Administration?", jawab: "Program ini membahas pekerjaan umum dan kebutuhan usaha. AI for Office & Administration masuk lebih dalam ke tugas HR, finance, dan purchasing." },
     ],
     foto: { src: fotoKelas, alt: "Peserta mengikuti kelas dengan laptop di sekeliling meja, di depan layar presentasi" },
+    didapat: [
+      "Template prompt AI siap pakai",
+      "Modul belajar digital",
+      "Daftar alat AI yang disarankan",
+      "Grup konsultasi dan jejaring",
+    ],
+    galeri: [
+      { src: fotoDiskusi, alt: "Peserta berdiskusi di sekeliling meja kelas" },
+      { src: fotoPraktik, alt: "Peserta bekerja dengan laptop di satu meja" },
+      { src: fotoRuang, alt: "Peserta mengerjakan latihan di laptop" },
+    ],
     format: ["online", "offline"],
     biaya: PERLU_DIISI,
     durasi: PERLU_DIISI,
@@ -102,6 +124,17 @@ export const daftarProgram: Program[] = [
       { tanya: "Boleh mengerjakan website untuk usaha saya sendiri?", jawab: "Boleh. Proyeknya bisa dipakai untuk portofolio pribadi maupun kebutuhan usaha." },
     ],
     foto: { src: fotoWebsite, alt: "Peserta membuka halaman website di laptop saat sesi praktik" },
+    didapat: [
+      "Kode sumber proyek website",
+      "Template landing page",
+      "Pendampingan proyek",
+      "Grup diskusi dan jejaring",
+    ],
+    galeri: [
+      { src: fotoBesar, alt: "Peserta belajar bersama di beberapa meja" },
+      { src: fotoMeja, alt: "Peserta duduk berhadapan dan bekerja dengan laptop" },
+      { src: fotoKelas, alt: "Peserta mengikuti materi di layar sambil praktik" },
+    ],
     format: ["online", "offline"],
     biaya: PERLU_DIISI,
     durasi: PERLU_DIISI,
@@ -138,6 +171,17 @@ export const daftarProgram: Program[] = [
       { tanya: "Saya bekerja di satu bagian saja. Apakah semua materi relevan?", jawab: "Anda mengenal semua materi, lalu bisa berfokus pada contoh dari bagian Anda. Ceritakan pekerjaan Anda saat konsultasi." },
     ],
     foto: { src: fotoKantor, alt: "Peserta berlatih dengan laptop di meja bersama" },
+    didapat: [
+      "Template prompt AI untuk pekerjaan kantor",
+      "Modul belajar digital",
+      "Daftar alat AI yang disarankan",
+      "Grup konsultasi dan jejaring",
+    ],
+    galeri: [
+      { src: fotoMandiri, alt: "Peserta berlatih dengan laptop" },
+      { src: fotoWebsite, alt: "Peserta mengerjakan latihan bersama di satu meja" },
+      { src: fotoPraktik, alt: "Peserta bekerja dengan laptop di satu meja" },
+    ],
     format: ["online", "offline"],
     biaya: PERLU_DIISI,
     durasi: PERLU_DIISI,
@@ -174,6 +218,17 @@ export const daftarProgram: Program[] = [
       { tanya: "Bisa diikuti satu tim dari perusahaan?", jawab: "Bisa. Ceritakan jumlah peserta dan bagian yang ingin dilatih lewat WhatsApp." },
     ],
     foto: { src: fotoMentor, alt: "Peserta menyimak penjelasan mentor di ruang kelas dengan layar presentasi" },
+    didapat: [
+      "Template dashboard industri",
+      "Studi kasus smart manufacturing",
+      "Modul belajar digital",
+      "Grup konsultasi penerapan AI",
+    ],
+    galeri: [
+      { src: fotoPresentasi, alt: "Pembahasan contoh produk di layar kelas" },
+      { src: fotoKelas, alt: "Peserta mengikuti materi di layar sambil praktik" },
+      { src: fotoDiskusi, alt: "Peserta berdiskusi di sekeliling meja kelas" },
+    ],
     format: ["online", "offline"],
     biaya: PERLU_DIISI,
     durasi: PERLU_DIISI,
