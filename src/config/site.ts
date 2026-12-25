@@ -47,11 +47,12 @@ export const situs = {
   },
 
   menu: [
+    { label: "Beranda", href: "/" },
     { label: "Program", href: "/program" },
     { label: "Panduan AI", href: "/panduan-ai" },
     { label: "Karier", href: "/karier" },
     { label: "Alumni", href: "/alumni" },
-    { label: "Untuk Perusahaan", href: "/perusahaan" },
+    { label: "Perusahaan", href: "/perusahaan" },
     { label: "Tentang", href: "/tentang" },
     { label: "Kontak", href: "/kontak" },
   ],
