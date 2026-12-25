@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+:root {
+  /* Warna diambil dari logo Tekno AI Academy */
+  --tinta: #01142d; /* navy latar logo */
+  --biru: #0068c6; /* biru lambang, untuk tautan dan tombol */
+  --biru-tua: #0053a0;
+  --terang: #2ba8ff; /* biru muda tulisan TEKNOAI, untuk aksen di atas navy */
+  --perak: #a7b9c8; /* perak tulisan ACADEMY */
+  --kabut: #eef2f6;
+
+  /* Tombol utama; berubah di atas latar gelap, lihat .atas-navy dan .atas-biru */
+  --cta: var(--biru);
+  --cta-teks: #ffffff;
+  --cta-tua: var(--biru-tua);
+
+  --background: #ffffff;
+  --foreground: var(--tinta);
+  --primary: var(--biru);
+  --primary-foreground: #ffffff;
+  --secondary: var(--kabut);
+  --secondary-foreground: var(--tinta);
+  --muted: var(--kabut);
+  --muted-foreground: #4a5a72;
+  --accent: var(--kabut);
+  --accent-foreground: var(--biru);
+  --destructive: #b42318;
+  --border: #cdd7e1;
+  --input: #758799;
+  --ring: var(--biru);
+}
+
+@theme inline {
+  --color-biru: var(--biru);
+  --color-biru-tua: var(--biru-tua);
+  --color-terang: var(--terang);
+  --color-perak: var(--perak);
+  --color-cta: var(--cta);
+  --color-cta-teks: var(--cta-teks);
+  --color-cta-tua: var(--cta-tua);
+  --color-tinta: var(--tinta);
+  --color-kabut: var(--kabut);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-teks), system-ui, sans-serif;
+  --font-judul: var(--font-judul-web), system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-block: 5rem 7rem;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-judul font-bold tracking-tight text-balance;
+  }
+  p {
+    @apply text-pretty;
+  }
+  :focus-visible {
+    outline: 3px solid var(--biru);
+    outline-offset: 3px;
+  }
+  .atas-navy {
+    --cta: var(--terang);
+    --cta-teks: var(--tinta);
+    --cta-tua: #63c0ff;
+  }
+  .atas-biru {
+    --cta: #ffffff;
+    --cta-teks: var(--tinta);
+    --cta-tua: var(--kabut);
+  }
+  /* Kotak putih di dalam latar gelap kembali memakai tombol biasa */
+  .atas-putih {
+    --cta: var(--biru);
+    --cta-teks: #ffffff;
+    --cta-tua: var(--biru-tua);
+  }
+  .atas-navy :focus-visible {
+    outline-color: var(--terang);
+  }
+  .atas-biru :focus-visible {
+    outline-color: #ffffff;
+  }
+  .atas-putih :focus-visible {
+    outline-color: var(--biru);
+  }
+}
+
+@utility wadah {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

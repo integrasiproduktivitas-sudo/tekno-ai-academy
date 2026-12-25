@@ -1,1 +1,18 @@
-# tekno-ai-academy
+# Tekno AI Academy
+
+Website Tekno AI Academy, bagian dari ekosistem Link Productive.
+
+| Ingin mengubah | Buka file |
+|---|---|
+| WhatsApp, email, alamat, medsos, domain, menu | `src/config/site.ts` |
+| Program, biaya, durasi, jadwal, mentor | `src/data/program.ts` |
+| Profesi dan program yang cocok | `src/data/profesi.ts` |
+| Cerita alumni dan izinnya | `src/data/alumni.ts` |
+| FAQ | `src/data/faq.ts` |
+| Isi halaman Untuk Perusahaan | `src/data/perusahaan.ts` |
+| Foto | `public/foto/` |
+| Logo | `public/logo-tekno-ai.png` (untuk latar gelap) |
+| Warna | bagian atas `src/app/globals.css` |
+
+Perintah: `npm install`, `npm run dev`, `npm run build`, `npm run lint`,
+dan `npm run cek-isi` untuk melihat data yang masih `[PERLU DIISI]`.

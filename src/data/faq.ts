@@ -1,0 +1,34 @@
+export type Faq = { tanya: string; jawab: string };
+
+export const faqUmum: Faq[] = [
+  {
+    tanya: "Saya belum pernah coding. Bisa ikut?",
+    jawab:
+      "Bisa. Tiga program AI tidak membutuhkan kemampuan coding. Program Web Developer for Business dimulai dari dasar dan naik bertahap.",
+  },
+  {
+    tanya: "Bagaimana memilih program yang tepat?",
+    jawab:
+      "Mulai dari pekerjaan Anda. Pilih profesi di bagian atas halaman ini untuk melihat program yang cocok, atau ceritakan kebutuhan Anda lewat WhatsApp. Konsultasinya gratis.",
+  },
+  {
+    tanya: "Kelasnya online atau offline?",
+    jawab:
+      "Tersedia keduanya. Kantor kami ada di Cilegon dan Yogyakarta. Tanyakan format yang sedang dibuka saat konsultasi.",
+  },
+  { tanya: "Berapa biayanya?", jawab: "Biaya tiap program: [PERLU DIISI]" },
+  {
+    tanya: "Berapa lama belajarnya, dan kapan mulai?",
+    jawab: "Durasi: [PERLU DIISI]. Jadwal kelas terdekat: [PERLU DIISI].",
+  },
+  {
+    tanya: "Apakah ada jaminan kerja setelah lulus?",
+    jawab:
+      "Tidak. Kami membantu Anda berlatih dan menyelesaikan proyek yang bisa ditunjukkan. Hasil kerja atau usaha tetap bergantung pada banyak hal di luar kelas.",
+  },
+  {
+    tanya: "Bisa untuk pelatihan tim perusahaan?",
+    jawab:
+      "Bisa. Buka halaman Untuk Perusahaan dan isi form penawaran, atau ceritakan kebutuhan tim Anda lewat WhatsApp.",
+  },
+];
