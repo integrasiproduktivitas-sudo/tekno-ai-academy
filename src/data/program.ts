@@ -63,6 +63,7 @@ export const daftarProgram: Program[] = [
       { judul: "ChatGPT untuk kerja harian", isi: "Menulis perintah yang jelas untuk menyusun ide, membuat email, dan merangkum informasi." },
       { judul: "Laporan dan notulen", isi: "Mengubah catatan mentah menjadi laporan kerja, notulen rapat, dan ringkasan data." },
       { judul: "Presentasi dan desain", isi: "Menyiapkan slide, infografis, dan materi promosi sederhana dengan alat AI." },
+      { judul: "Video dengan AI", isi: "Menyusun naskah, subtitle, dan suntingan video promosi dengan bantuan AI." },
       { judul: "Administrasi bisnis", isi: "Membuat dokumen, menyusun SOP, dan mengurus administrasi pelanggan." },
       { judul: "Analisis data sederhana", isi: "Membaca data penjualan dan mengambil kesimpulan yang bisa dipakai." },
       { judul: "Alur kerja dengan AI", isi: "Memasang AI ke dalam rutinitas kerja, untuk diri sendiri atau tim." },
@@ -99,7 +100,7 @@ export const daftarProgram: Program[] = [
     nama: "Web Developer for Business",
     janji: "Bangun website bisnis dari halaman kosong sampai tayang.",
     ringkasan:
-      "Belajar bertahap: menyusun halaman, dasar UI/UX, landing page promosi, sampai menghubungkannya ke WhatsApp dan marketplace. Website buatan Anda menjadi portofolio.",
+      "Belajar bertahap: menyusun halaman, dasar UI/UX, landing page promosi, sampai menambahkan fitur AI dan menampilkan data perangkat IoT. Website buatan Anda menjadi portofolio.",
     untuk: ["Calon web developer", "Mahasiswa", "Pemilik usaha"],
     cocokBila: [
       "ingin belajar membuat website dari dasar",
@@ -111,6 +112,8 @@ export const daftarProgram: Program[] = [
       { judul: "Landing page", isi: "Membuat halaman promosi dengan satu tujuan yang jelas, misalnya penjualan atau pengumpulan kontak." },
       { judul: "Dasar UI/UX", isi: "Membuat halaman yang nyaman dipakai dan mudah dipahami pengunjung." },
       { judul: "Integrasi WhatsApp dan marketplace", isi: "Menghubungkan website ke WhatsApp bisnis, marketplace, dan media sosial." },
+      { judul: "Website berbasis AI", isi: "Memakai AI untuk membantu menulis kode dan menambahkan fitur AI, misalnya asisten tanya jawab." },
+      { judul: "Website dan IoT", isi: "Menampilkan data sensor atau perangkat di halaman web yang mudah dibaca." },
       { judul: "Website untuk branding", isi: "Memakai website untuk memperkuat identitas usaha dan kepercayaan pelanggan." },
       { judul: "Proyek portofolio", isi: "Mengerjakan satu website sendiri, dari rancangan sampai tayang." },
     ],

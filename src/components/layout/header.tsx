@@ -21,7 +21,7 @@ export function Header() {
         <Logo />
         <nav aria-label="Menu utama" className="hidden items-center gap-1 lg:flex">
           {situs.menu.map((m) => (
-            <Link key={m.href} href={m.href} className="rounded-md px-3 py-2 font-medium hover:bg-white/10">
+            <Link key={m.href} href={m.href} className="rounded-md px-2 py-2 font-medium xl:px-3 hover:bg-white/10">
               {m.label}
             </Link>
           ))}

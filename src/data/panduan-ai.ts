@@ -44,11 +44,25 @@ export const tugasAi: TugasAi[] = [
     contoh: "Buat kerangka presentasi 6 slide tentang hasil penjualan triwulan ini untuk pimpinan. Satu pesan utama per slide, dan tandai slide yang butuh grafik.",
   },
   {
+    id: "video",
+    tugas: "Membuat dan menyunting video",
+    bantuan: "Menyusun naskah, membuat subtitle otomatis, merapikan suara, dan memotong rekaman.",
+    alat: ["CapCut", "Canva", "Descript"],
+    contoh: "Buat naskah video promosi 30 detik untuk kedai kopi. Bagi menjadi pembuka, isi, dan ajakan. Tulis juga gambar yang perlu direkam di tiap bagian.",
+  },
+  {
     id: "website",
     tugas: "Membuat website dan menulis kode",
     bantuan: "Menulis potongan kode, menjelaskan pesan galat, dan memeriksa hasil kerja Anda.",
     alat: ["GitHub Copilot", "Cursor", "Claude"],
     contoh: "Buat bagian daftar menu untuk website toko kue dengan HTML dan CSS. Harus rapi di HP. Jelaskan tiap bagian kodenya untuk pemula.",
+  },
+  {
+    id: "iot",
+    tugas: "Merancang perangkat IoT dan dashboard",
+    bantuan: "Menjelaskan rangkaian, menulis kode sensor, dan menyusun halaman untuk memantau datanya.",
+    alat: ["ChatGPT", "Claude", "GitHub Copilot"],
+    contoh: "Saya ingin memantau suhu ruangan dengan ESP32 dan sensor DHT22. Sebutkan komponennya, langkah merangkai, dan kode untuk mengirim data ke website. Jelaskan untuk pemula.",
   },
   {
     id: "otomatis",
