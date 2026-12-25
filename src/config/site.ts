@@ -14,8 +14,8 @@ export const situs = {
   namaLengkap: "Tekno AI Academy by Link Productive",
   deskripsi:
     "Sekolah coding dan AI dari Link Productive untuk kerja dan bisnis. Belajar dari nol lewat proyek nyata, bersama mentor, online maupun offline.",
-  /** Alamat sementara dari Vercel. Ganti bila domain sendiri sudah siap (tanpa garis miring di akhir). */
-  domain: "https://tekno-ai-academy.vercel.app",
+  /** Alamat utama situs (tanpa garis miring di akhir). */
+  domain: "https://teknoai.linkproductive.com",
 
   whatsapp: "https://wa.me/628138298543",
   whatsappTampil: "+62 813-8298-543",
