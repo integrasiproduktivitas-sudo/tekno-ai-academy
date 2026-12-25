@@ -74,8 +74,8 @@ export function TampilanAlumni({ kelompok, pilihan = "" }: { kelompok: Kelompok[
               </div>
             ) : (
               <div>
-                <p className="text-xl font-medium">Cerita alumni program ini segera hadir.</p>
-                <p className="mt-2 text-muted-foreground">Sementara itu, tanyakan langsung contoh proyek yang dikerjakan di kelas.</p>
+                <p className="text-xl font-medium">Belum ada cerita alumni dari program ini.</p>
+                <p className="mt-2 text-muted-foreground">Tanyakan langsung contoh proyek yang dikerjakan di kelas.</p>
                 <TombolWhatsApp program={k.nama} variant="outline" size="default" className="mt-5 h-11 border-biru text-biru">
                   Tanya program ini
                 </TombolWhatsApp>

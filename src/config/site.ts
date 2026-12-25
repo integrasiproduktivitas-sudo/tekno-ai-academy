@@ -13,8 +13,8 @@ export const situs = {
   nama: "Tekno AI Academy",
   deskripsi:
     "Sekolah coding dan AI untuk kerja dan bisnis. Belajar dari nol lewat proyek nyata, bersama mentor, online maupun offline.",
-  /** Contoh: "https://domainanda.com" (tanpa garis miring di akhir) */
-  domain: "[PERLU DIISI]",
+  /** Alamat sementara dari Vercel. Ganti bila domain sendiri sudah siap (tanpa garis miring di akhir). */
+  domain: "https://tekno-ai-academy.vercel.app",
 
   whatsapp: "https://wa.me/628138298543",
   whatsappTampil: "+62 813-8298-543",
