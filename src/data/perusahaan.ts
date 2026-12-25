@@ -10,8 +10,8 @@ export const kebutuhanTim: { bagian: string; isi: string; program: SlugProgram }
 ];
 
 export const faqPerusahaan: Faq[] = [
-  { tanya: "Berapa biaya pelatihan tim?", jawab: "Biaya: [PERLU DIISI]. Isi form supaya kami bisa menyiapkan penawaran sesuai kebutuhan Anda." },
-  { tanya: "Berapa jumlah peserta minimal?", jawab: "Jumlah peserta minimal: [PERLU DIISI]." },
-  { tanya: "Bisa diadakan di tempat kami?", jawab: "Lokasi pelatihan yang tersedia: [PERLU DIISI]. Tulis lokasi tim Anda di form agar bisa kami cek." },
+  { tanya: "Berapa biaya pelatihan tim?", jawab: "Isi form penawaran. Kami siapkan biayanya sesuai program, jumlah peserta, dan format yang Anda pilih." },
+  { tanya: "Berapa jumlah peserta minimal?", jawab: "Tulis perkiraan jumlah peserta di form. Kami beri tahu pilihan yang sesuai untuk tim Anda." },
+  { tanya: "Bisa diadakan di tempat kami?", jawab: "Tulis lokasi tim Anda di kolom kebutuhan. Kami cek dulu, lalu kabari pilihan yang tersedia." },
   { tanya: "Apakah peserta harus paham IT?", jawab: "Tidak. Program AI disusun untuk peserta non-teknis, dan program website dimulai dari dasar." },
 ];

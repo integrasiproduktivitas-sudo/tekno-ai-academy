@@ -7,9 +7,8 @@ import { Ajakan } from "@/components/beranda/ajakan";
 import { ContohInspeksi, ContohKantor, ContohPrompt, ContohWebsite } from "@/components/beranda/contoh-latihan";
 import { BagianFaq } from "@/components/beranda/faq";
 import { DataTerstruktur } from "@/components/data-terstruktur";
-import { TeksIsi } from "@/components/teks-isi";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
-import { domainSitus } from "@/config/site";
+import { domainSitus, sudahDiisi } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
 import { ambilProgram, daftarProgram, type SlugProgram } from "@/data/program";
 import { skemaKursus } from "@/lib/seo";
@@ -33,6 +32,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+const urutan = new Intl.ListFormat("id", { type: "conjunction" });
+/** ["Durasi", "Jadwal", "Biaya"] menjadi "Durasi, jadwal, dan biaya" */
+const gabung = (nama: string[]) =>
+  urutan.format(nama.map((n, i) => (i === 0 ? n : n.toLowerCase())));
+
 const contoh: Record<SlugProgram, React.ReactNode> = {
   "ai-business-productivity": <div className="border"><ContohPrompt /></div>,
   "web-developer-for-business": <ContohWebsite />,
@@ -44,13 +48,25 @@ export default async function DetailProgram({ params }: Props) {
   const p = ambilProgram((await params).slug);
   if (!p) notFound();
 
-  const fakta = [
-    ["Format", p.format.map((f) => (f === "online" ? "Online" : "Offline")).join(" dan ")],
+  const rincian = [
     ["Durasi", p.durasi],
     ["Jadwal", p.jadwal],
     ["Biaya", p.biaya],
     ["Mentor", p.mentor],
   ];
+  const fakta = [
+    ["Format", p.format.map((f) => (f === "online" ? "Online" : "Offline")).join(" dan ")],
+    ...rincian.filter(([, nilai]) => sudahDiisi(nilai)),
+  ];
+  // Rincian yang belum diisi digabung menjadi satu ajakan bertanya.
+  const ditanyakan = rincian.filter(([, nilai]) => !sudahDiisi(nilai)).map(([nama]) => nama);
+  if (ditanyakan.length > 0) fakta.push([gabung(ditanyakan), "Tanyakan saat konsultasi gratis"]);
+  const jawabanBiaya = [
+    ...rincian.slice(0, 3).filter(([, nilai]) => sudahDiisi(nilai)).map(([nama, nilai]) => `${nama}: ${nilai}.`),
+    ditanyakan.length > 0
+      ? `${gabung(ditanyakan)} untuk kelas terdekat kami jelaskan lewat WhatsApp. Konsultasinya gratis.`
+      : "Ada pertanyaan lain? Konsultasinya gratis.",
+  ].join(" ");
 
   return (
     <>
@@ -75,11 +91,11 @@ export default async function DetailProgram({ params }: Props) {
       </div>
 
       <section aria-label="Informasi kelas" className="atas-navy bg-tinta text-white">
-        <dl className="wadah grid grid-cols-2 gap-x-6 gap-y-6 py-8 md:grid-cols-3 lg:grid-cols-5">
+        <dl className="wadah flex flex-wrap gap-x-14 gap-y-6 py-8">
           {fakta.map(([nama, nilai]) => (
             <div key={nama}>
               <dt className="text-white/85">{nama}</dt>
-              <dd className="mt-1 text-lg font-semibold"><TeksIsi>{nilai}</TeksIsi></dd>
+              <dd className="mt-1 text-lg font-semibold">{nilai}</dd>
             </div>
           ))}
         </dl>
@@ -132,7 +148,7 @@ export default async function DetailProgram({ params }: Props) {
       <BagianFaq
         daftar={[
           ...p.faq,
-          { tanya: "Berapa biaya dan kapan jadwalnya?", jawab: `Biaya: ${p.biaya}. Durasi: ${p.durasi}. Jadwal: ${p.jadwal}.` },
+          { tanya: "Berapa biaya dan kapan jadwalnya?", jawab: jawabanBiaya },
         ]}
       />
 

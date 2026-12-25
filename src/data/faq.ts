@@ -16,10 +16,13 @@ export const faqUmum: Faq[] = [
     jawab:
       "Tersedia keduanya. Kantor kami ada di Cilegon dan Yogyakarta. Tanyakan format yang sedang dibuka saat konsultasi.",
   },
-  { tanya: "Berapa biayanya?", jawab: "Biaya tiap program: [PERLU DIISI]" },
+  {
+    tanya: "Berapa biayanya?",
+    jawab: "Tanyakan lewat WhatsApp. Kami jelaskan biaya program yang Anda minati, dan konsultasinya gratis.",
+  },
   {
     tanya: "Berapa lama belajarnya, dan kapan mulai?",
-    jawab: "Durasi: [PERLU DIISI]. Jadwal kelas terdekat: [PERLU DIISI].",
+    jawab: "Durasi dan jadwal kelas terdekat kami sampaikan lewat WhatsApp. Sebutkan program dan format yang Anda inginkan.",
   },
   {
     tanya: "Apakah ada jaminan kerja setelah lulus?",

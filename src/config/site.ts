@@ -3,7 +3,10 @@
  * Ubah di sini saja; seluruh halaman ikut berubah.
  */
 
-/** Penanda untuk data yang belum tersedia. Lihat daftarnya: npm run cek-isi */
+/**
+ * Penanda untuk data yang belum tersedia. Pengunjung tidak melihatnya:
+ * halaman mengarahkan mereka untuk bertanya. Lihat daftarnya: npm run cek-isi
+ */
 export const PERLU_DIISI = "[PERLU DIISI]";
 
 export const situs = {
@@ -18,8 +21,6 @@ export const situs = {
   email: "linkproductive@gmail.com",
   /** Contoh: "Senin sampai Jumat, 09.00 sampai 17.00 WIB" */
   jamLayanan: PERLU_DIISI as string,
-  /** Tahun Tekno AI Academy mulai mengajar */
-  tahunMulai: PERLU_DIISI as string,
 
   kantor: [
     {
@@ -52,6 +53,8 @@ export const situs = {
     { label: "Kontak", href: "/kontak" },
   ],
 } as const;
+
+export const sudahDiisi = (nilai: string) => !nilai.includes(PERLU_DIISI);
 
 /** Domain yang sudah valid, atau undefined selama belum diisi. */
 export const domainSitus = situs.domain.startsWith("https://")

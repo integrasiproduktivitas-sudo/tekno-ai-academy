@@ -1,9 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { TeksIsi } from "@/components/teks-isi";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
-import { domainSitus, situs } from "@/config/site";
+import { domainSitus, situs, sudahDiisi } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Kontak dan alamat",
@@ -38,10 +37,12 @@ export default function HalamanKontak() {
                 <a href={`mailto:${situs.email}`} className="inline-flex min-h-11 items-center break-all underline underline-offset-4">{situs.email}</a>
               </dd>
             </div>
-            <div>
-              <dt className="font-semibold">Jam layanan</dt>
-              <dd><TeksIsi>{situs.jamLayanan}</TeksIsi></dd>
-            </div>
+            {sudahDiisi(situs.jamLayanan) && (
+              <div>
+                <dt className="font-semibold">Jam layanan</dt>
+                <dd>{situs.jamLayanan}</dd>
+              </div>
+            )}
           </dl>
         </div>
       </div>

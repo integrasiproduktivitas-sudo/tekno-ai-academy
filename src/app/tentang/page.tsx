@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import foto from "../../../public/foto/sesi-mentor.jpg";
 import { Ajakan } from "@/components/beranda/ajakan";
-import { TeksIsi } from "@/components/teks-isi";
 import { domainSitus, situs } from "@/config/site";
 
 export const metadata: Metadata = {
@@ -12,6 +11,13 @@ export const metadata: Metadata = {
     "Tekno AI Academy adalah sekolah coding dan AI untuk kerja dan bisnis, bagian dari ekosistem Link Productive.",
   alternates: domainSitus ? { canonical: "/tentang" } : undefined,
 };
+
+/* Sumber: linkproductive.com/vision-mission */
+const perjalanan = [
+  { tahun: "2014", isi: "Mulai membuat website dan aplikasi untuk UMKM bersama mahasiswa." },
+  { tahun: "2016", isi: "Mulai rutin mengadakan pelatihan berbasis proyek untuk mahasiswa di beberapa kota." },
+  { tahun: "2021", isi: "PT Integrasi Produktivitas Indonesia dibentuk dengan merek Link Productive." },
+];
 
 const caraMengajar = [
   { judul: "Mulai dari nol", isi: "Anda tidak perlu latar belakang IT. Materi disusun dari dasar dan naik bertahap." },
@@ -48,7 +54,15 @@ export default function HalamanTentang() {
             <p>
               {situs.nama} berada dalam ekosistem {situs.induk.nama}, yang dikelola {situs.induk.badanHukum}.
             </p>
-            <p className="mt-3">Mulai mengajar: <TeksIsi>{situs.tahunMulai}</TeksIsi></p>
+            <p className="mt-3 text-perak">Pengalaman mengajar kami tumbuh dari perjalanan Link Productive:</p>
+            <dl className="mt-5">
+              {perjalanan.map((t) => (
+                <div key={t.tahun} className="grid grid-cols-[4.5rem_1fr] gap-3 border-t border-perak/40 py-4">
+                  <dt className="font-judul text-2xl leading-7 font-bold text-terang">{t.tahun}</dt>
+                  <dd>{t.isi}</dd>
+                </div>
+              ))}
+            </dl>
             <a href={situs.induk.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
               Buka website {situs.induk.nama}
             </a>

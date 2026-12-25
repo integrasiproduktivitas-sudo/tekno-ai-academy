@@ -15,4 +15,5 @@ Website Tekno AI Academy, bagian dari ekosistem Link Productive.
 | Warna | bagian atas `src/app/globals.css` |
 
 Perintah: `npm install`, `npm run dev`, `npm run build`, `npm run lint`,
-dan `npm run cek-isi` untuk melihat data yang masih `[PERLU DIISI]`.
+dan `npm run cek-isi` untuk melihat data yang masih `[PERLU DIISI]`. Penanda itu tidak tampil
+di website; pengunjung diarahkan bertanya sampai datanya diisi.

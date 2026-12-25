@@ -1,4 +1,4 @@
-import { domainSitus, PERLU_DIISI, situs } from "@/config/site";
+import { domainSitus, situs, sudahDiisi } from "@/config/site";
 import type { Program } from "@/data/program";
 
 export function skemaOrganisasi() {
@@ -28,7 +28,6 @@ export function skemaOrganisasi() {
 
 /** Data yang masih "[PERLU DIISI]" tidak ikut dikirim ke mesin pencari. */
 export function skemaKursus(p: Program) {
-  const terisi = (nilai: string) => !nilai.includes(PERLU_DIISI);
   return {
     "@context": "https://schema.org",
     "@type": "Course",
@@ -46,7 +45,7 @@ export function skemaKursus(p: Program) {
     hasCourseInstance: p.format.map((f) => ({
       "@type": "CourseInstance",
       courseMode: f === "online" ? "Online" : "Onsite",
-      ...(terisi(p.mentor) && { instructor: { "@type": "Person", name: p.mentor } }),
+      ...(sudahDiisi(p.mentor) && { instructor: { "@type": "Person", name: p.mentor } }),
     })),
   };
 }
