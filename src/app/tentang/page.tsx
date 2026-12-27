@@ -63,9 +63,14 @@ export default function HalamanTentang() {
                 </div>
               ))}
             </dl>
-            <a href={situs.induk.url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
-              Buka website {situs.induk.nama}
-            </a>
+            <div className="mt-4 flex flex-wrap gap-x-8">
+              <Link href="/karier#magang" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+                Lihat merek dalam ekosistem
+              </Link>
+              <a href={situs.induk.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">
+                Buka website {situs.induk.nama}
+              </a>
+            </div>
           </div>
         </div>
       </section>

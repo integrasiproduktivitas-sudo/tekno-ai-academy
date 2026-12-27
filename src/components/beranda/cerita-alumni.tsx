@@ -1,8 +1,10 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import { KarierAlumni } from "@/components/alumni/karier-alumni";
+import { LogoTempat } from "@/components/alumni/logo-tempat";
 import { Potret } from "@/components/alumni/potret";
 import { daftarAlumni } from "@/data/alumni";
+import { tempatBekerja } from "@/data/tempat-kerja";
 
 export function CeritaAlumni() {
   const utama = daftarAlumni.filter((a) => a.tampilDiBeranda);
@@ -28,6 +30,10 @@ export function CeritaAlumni() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="mt-12">
+          <h3 className="text-2xl">Tempat alumni kami berkarier</h3>
+          <div className="mt-5"><LogoTempat daftar={tempatBekerja} /></div>
         </div>
         <ul className="mt-12 grid grid-cols-5 gap-1.5 sm:grid-cols-9 sm:gap-2">
           {lainnya.map((a) => (

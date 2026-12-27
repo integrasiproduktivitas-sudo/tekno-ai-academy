@@ -17,6 +17,14 @@ export function RingkasKarier() {
             </li>
           ))}
         </ul>
+        <div className="mt-10 grid gap-3 border-l-4 border-terang pl-5 sm:flex sm:items-center sm:justify-between sm:gap-8">
+          <p className="max-w-2xl text-lg">
+            Ekosistem Link Productive juga kami siapkan sebagai tempat magang peserta nantinya.
+          </p>
+          <Link href="/karier#magang" className="inline-flex min-h-11 shrink-0 items-center gap-1.5 font-semibold text-terang underline-offset-4 hover:underline">
+            Lihat peluang magang <ArrowRight aria-hidden className="size-4" />
+          </Link>
+        </div>
       </div>
     </section>
   );

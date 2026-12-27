@@ -5,6 +5,7 @@ import foto from "../../../public/foto/kelas-besar.jpg";
 import { KarierAlumni } from "@/components/alumni/karier-alumni";
 import { Potret } from "@/components/alumni/potret";
 import { Ajakan } from "@/components/beranda/ajakan";
+import { PeluangMagang } from "@/components/karier/peluang-magang";
 import { domainSitus } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
 import { bidangKarier, langkahKarier } from "@/data/karier";
@@ -13,7 +14,7 @@ import { ambilProgram } from "@/data/program";
 export const metadata: Metadata = {
   title: "Karier dengan AI dan teknologi",
   description:
-    "Kenali bidang kerja yang memakai AI: website, IoT, administrasi, keuangan, video, data, dan industri. Lengkap dengan ide portofolio.",
+    "Kenali bidang kerja yang memakai AI: website, IoT, administrasi, keuangan, video, data, dan industri. Lengkap dengan ide portofolio dan peluang magang.",
   alternates: domainSitus ? { canonical: "/karier" } : undefined,
 };
 
@@ -108,6 +109,7 @@ export default function HalamanKarier() {
           </ol>
         </div>
       </section>
+      <PeluangMagang />
       <Ajakan />
     </>
   );
