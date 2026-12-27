@@ -8,6 +8,7 @@ import { EmpatProgram } from "@/components/beranda/empat-program";
 import { BagianFaq } from "@/components/beranda/faq";
 import { Hero } from "@/components/beranda/hero";
 import { RingkasKarier } from "@/components/beranda/ringkas-karier";
+import { UmkmEkosistem } from "@/components/beranda/umkm-ekosistem";
 import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { DataTerstruktur } from "@/components/data-terstruktur";
 import { domainSitus } from "@/config/site";
@@ -24,6 +25,7 @@ export default function Beranda() {
       <DataTerstruktur data={skemaOrganisasi()} />
       <Hero />
       <CariProgram />
+      <UmkmEkosistem />
       <EmpatProgram />
       <PelatihanGratis />
       <CaraBelajar />
