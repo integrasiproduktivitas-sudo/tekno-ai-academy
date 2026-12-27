@@ -99,6 +99,36 @@ export const daftarAlumni: Alumni[] = [
     tanpaFoto: true,
   },
   {
+    // Sekolah atau kampus dan foto: [PERLU DIISI]
+    id: "muhammad-fahri",
+    nama: "Muhammad Fahri",
+    program: "web-developer-for-business",
+    programAsal: "Website dan IoT",
+    proyek: "Memimpin proyek sistem produksi dan stok untuk KhumKhum, produsen camilan jamur di Kulon Progo.",
+    masihPeserta: true,
+    tanpaFoto: true,
+  },
+  {
+    // Sekolah atau kampus dan foto: [PERLU DIISI]
+    id: "darmawan-wibisono",
+    nama: "Darmawan Wibisono",
+    program: "web-developer-for-business",
+    programAsal: "Website dan IoT",
+    proyek: "Ikut mengembangkan sistem produksi dan stok untuk KhumKhum, produsen camilan jamur di Kulon Progo.",
+    masihPeserta: true,
+    tanpaFoto: true,
+  },
+  {
+    // Sekolah atau kampus dan foto: [PERLU DIISI]
+    id: "desia-anjani",
+    nama: "Desia Anjani",
+    program: "web-developer-for-business",
+    programAsal: "Website dan IoT",
+    proyek: "Ikut mengembangkan sistem produksi dan stok untuk KhumKhum, produsen camilan jamur di Kulon Progo.",
+    masihPeserta: true,
+    tanpaFoto: true,
+  },
+  {
     id: "nurafni-bulandari",
     nama: "Nur’afni Bulandari",
     kampus: "Universitas Gadjah Mada",
