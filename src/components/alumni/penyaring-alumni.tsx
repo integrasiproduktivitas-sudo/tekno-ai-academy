@@ -18,6 +18,7 @@ export function TampilanAlumni({ kelompok, pilihan = "" }: { kelompok: Kelompok[
   const dipilih = kelompok.some((k) => k.slug === pilihan) ? pilihan : "";
   const tampil = kelompok.filter((k) => !dipilih || k.slug === dipilih);
   const jumlah = tampil.reduce((n, k) => n + k.cerita.length, 0);
+  const adaPeserta = tampil.some((k) => k.cerita.some((a) => a.masihPeserta));
 
   return (
     <>
@@ -47,7 +48,7 @@ export function TampilanAlumni({ kelompok, pilihan = "" }: { kelompok: Kelompok[
 
       <div className="wadah pt-10 pb-16 lg:pb-24">
         <p role="status" className="text-lg text-muted-foreground">
-          {jumlah > 0 ? `${jumlah} alumni` : "Belum ada alumni dari program ini"}
+          {jumlah > 0 ? `${jumlah} alumni${adaPeserta ? " dan peserta" : ""}` : "Belum ada alumni dari program ini"}
         </p>
         {tampil.map((k) => (
           <section key={k.slug} aria-labelledby={`alumni-${k.slug}`} className="mt-6 grid gap-6 border-t-2 border-tinta pt-8 pb-10 lg:grid-cols-[1fr_1.9fr] lg:gap-14 lg:pb-14">
@@ -64,7 +65,7 @@ export function TampilanAlumni({ kelompok, pilihan = "" }: { kelompok: Kelompok[
                     <Potret alumni={a} className="self-start" />
                     <div>
                       <h3 className="text-xl leading-snug">{a.nama}</h3>
-                      <p className="text-muted-foreground">{a.kampus}</p>
+                      {a.kampus && <p className="text-muted-foreground">{a.kampus}</p>}
                       {a.programAsal && <p className="text-muted-foreground">Program {a.programAsal}</p>}
                       <p className="mt-2">{a.proyek}</p>
                       <KarierAlumni alumni={a} />

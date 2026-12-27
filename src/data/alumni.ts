@@ -13,7 +13,8 @@ import type { SlugProgram } from "./program";
 export type Alumni = {
   id: string;
   nama: string;
-  kampus: string;
+  /** Kampus atau sekolah. */
+  kampus?: string;
   program: SlugProgram;
   /** Nama program saat alumni belajar, sesuai catatan Link Productive. */
   programAsal?: string;
@@ -21,6 +22,10 @@ export type Alumni = {
   proyek: string;
   karier?: { jenis: "kerja" | "magang"; tempat: string };
   tampilDiBeranda?: boolean;
+  /** Masih belajar atau sekolah: tampil di halaman Alumni dan program, tidak di beranda. */
+  masihPeserta?: boolean;
+  /** Isi true selama fotonya belum ada; yang tampil inisial nama. */
+  tanpaFoto?: boolean;
 };
 
 export const fotoAlumni = (a: Pick<Alumni, "id">) => `/foto/alumni/${a.id}.jpg`;
@@ -62,6 +67,36 @@ export const daftarAlumni: Alumni[] = [
     programAsal: "Web Developer",
     proyek: "Membangun website mitra UMKM bersama tim dari beberapa kampus, dari rancangan sampai dipakai.",
     karier: { jenis: "kerja", tempat: "IT Developer di Lintasarta" },
+  },
+  {
+    id: "muhammad-ridwan",
+    nama: "Muhammad Ridwan",
+    kampus: "Siswa SMK Negeri 1 Cilegon, Rekayasa Perangkat Lunak",
+    program: "web-developer-for-business",
+    programAsal: "Website dan IoT",
+    proyek: "Membuat sistem kafe berbasis website untuk Rata Coffee dan Soto Betawi Bang Gofur, serta ikut mengembangkan sistem Koperasi Merah Putih dan website Snapp.Frame.",
+    karier: { jenis: "magang", tempat: "Link Productive" },
+    masihPeserta: true,
+  },
+  {
+    id: "kevin-arkan-efendi",
+    nama: "Kevin Arkan Efendi",
+    kampus: "Siswa SMK Negeri 1 Cilegon, Rekayasa Perangkat Lunak",
+    program: "web-developer-for-business",
+    programAsal: "Website dan IoT",
+    proyek: "Ikut mengembangkan sistem Koperasi Merah Putih, sistem permintaan karyawan, website TP PKK Pulomerak, dan website Snapp.Frame.",
+    karier: { jenis: "magang", tempat: "Link Productive" },
+    masihPeserta: true,
+  },
+  {
+    // Sekolah atau kampus dan foto: [PERLU DIISI]
+    id: "dzaka-arya-putera",
+    nama: "Dzaka Arya Putera",
+    program: "web-developer-for-business",
+    programAsal: "Website dan IoT",
+    proyek: "Menguji fungsi, keamanan data, dan hak akses pada Mangrove Link.",
+    masihPeserta: true,
+    tanpaFoto: true,
   },
   {
     id: "nurafni-bulandari",

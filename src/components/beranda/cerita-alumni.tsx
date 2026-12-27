@@ -8,7 +8,7 @@ import { tempatBekerja } from "@/data/tempat-kerja";
 
 export function CeritaAlumni() {
   const utama = daftarAlumni.filter((a) => a.tampilDiBeranda);
-  const lainnya = daftarAlumni.filter((a) => !a.tampilDiBeranda);
+  const lainnya = daftarAlumni.filter((a) => !a.tampilDiBeranda && !a.masihPeserta);
   return (
     <section aria-labelledby="judul-alumni" className="bg-kabut">
       <div className="wadah py-16 lg:py-24">
