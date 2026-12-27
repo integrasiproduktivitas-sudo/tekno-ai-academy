@@ -93,6 +93,11 @@ export default function HalamanKarya() {
               <GambarKarya karya={k} />
               <h3 className="mt-3 text-lg leading-tight sm:text-xl">{k.nama}</h3>
               <p className="mt-1 text-muted-foreground">{k.guna}</p>
+              {k.url && (
+                <a href={k.url} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center gap-1 font-semibold text-biru underline underline-offset-4">
+                  Buka website<span className="sr-only"> {k.nama}</span> <ArrowUpRight aria-hidden className="size-4 shrink-0" />
+                </a>
+              )}
             </li>
           ))}
         </ul>

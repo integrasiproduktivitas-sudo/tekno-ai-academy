@@ -1,6 +1,6 @@
 /**
  * Karya web dan sistem peserta bersama Link Code.
- * Sumber: linkproductive.com/link-code (portofolio).
+ * Sumber: linkproductive.com/link-code (portofolio) dan linkproductive.com/investasi.
  * Gambar: public/karya/<id>.webp (1000 x 524).
  * `url` hanya untuk website yang sudah dicek aktif.
  */
@@ -110,7 +110,15 @@ export const karyaIndustri: (Karya & { untuk: string })[] = [
 ];
 
 /** Website dan platform lainnya. Gambarnya di public/karya/<id>.webp. */
-export const karyaLain: { id: string; nama: string; guna: string }[] = [
+export const karyaLain: { id: string; nama: string; guna: string; url?: string; hanyaLogo?: boolean }[] = [
+  { id: "snapp-frame", nama: "Snapp.frame", guna: "Info studio photobox di Cilegon, contoh hasil, dan pemesanan jadwal.", url: "https://snappframe.linkproductive.com" },
+  { id: "cuan-creator", nama: "Cuan Creator Academy", guna: "Info kelas pemasaran digital, karya peserta, dan alur pendaftaran.", url: "https://cuancreator.linkproductive.com" },
+  { id: "green-productive", nama: "Green Productive Academy", guna: "Peta profesi hijau dan info pelatihan teknologi hijau.", url: "https://greenproductive.linkproductive.com" },
+  { id: "mental-bertumbuh", nama: "Mental Bertumbuh Academy", guna: "Info kelas kesehatan mental dan pengembangan diri untuk anak muda.", url: "https://mentalbertumbuh.linkproductive.com" },
+  { id: "tautkasih", nama: "Tautkasih", guna: "Paket, layanan, dan galeri wedding organizer di Cilegon dan Banten.", url: "https://tautkasih.linkproductive.com" },
+  // hanyaLogo: ganti gambarnya dengan tampilan layar, lalu hapus tanda ini.
+  { id: "lp-academic-partner", nama: "LP Academic Partner", guna: "Info layanan pendampingan tugas akhir.", url: "https://academic.linkproductive.com", hanyaLogo: true },
+  { id: "lp-career-ready", nama: "LP Career Ready", guna: "Info program persiapan masuk dunia kerja.", url: "https://careerready.linkproductive.com", hanyaLogo: true },
   { id: "mangrove-link", nama: "Mangrove Link", guna: "Pemantauan proyek penanaman mangrove dan dampak sosialnya, terbuka untuk semua pihak." },
   { id: "smart-productive", nama: "Smart Productive LinkPro", guna: "Dasbor produktivitas dan kalkulator waktu henti mesin untuk lini produksi." },
   { id: "linkpro-media", nama: "LinkPro Media", guna: "Portal berita dengan kategori, pencarian, simpan artikel, dan mode gelap." },
