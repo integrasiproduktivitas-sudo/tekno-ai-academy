@@ -100,8 +100,8 @@ export const daftarAlumni: Alumni[] = [
   },
   {
     // Sekolah atau kampus dan foto: [PERLU DIISI]
-    id: "muhammad-fahri",
-    nama: "Muhammad Fahri",
+    id: "muhammad-fachry",
+    nama: "Muhammad Fachry",
     program: "web-developer-for-business",
     programAsal: "Website dan IoT",
     proyek: "Memimpin proyek sistem produksi dan stok untuk KhumKhum, produsen camilan jamur di Kulon Progo.",
