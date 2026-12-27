@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Ajakan } from "@/components/beranda/ajakan";
+import { AlatAi } from "@/components/beranda/alat-ai";
 import { BantuanAi } from "@/components/beranda/bantuan-ai";
 import { CariProgram } from "@/components/beranda/cari-program";
 import { CaraBelajar } from "@/components/beranda/cara-belajar";
@@ -29,6 +30,7 @@ export default function Beranda() {
       <CariProgram />
       <UmkmEkosistem />
       <EmpatProgram />
+      <AlatAi />
       <PelatihanGratis />
       <CaraBelajar />
       <KaryaPeserta />

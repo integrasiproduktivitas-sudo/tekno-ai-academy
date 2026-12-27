@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import foto from "../../../public/foto/praktik-website.jpg";
+import { DaftarAlat } from "@/components/panduan/daftar-alat";
 import { SalinPerintah } from "@/components/panduan/salin-perintah";
 import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { domainSitus } from "@/config/site";
@@ -51,7 +52,10 @@ export default function HalamanPanduanAi() {
             <div>
               <h2 id={`judul-${t.id}`} className="text-3xl">{t.tugas}</h2>
               <p className="mt-3 text-lg text-muted-foreground">{t.bantuan}</p>
-              <p className="mt-4 text-lg"><span className="text-muted-foreground">Alat: </span><strong className="font-semibold text-biru-tua">{t.alat.join(", ")}</strong></p>
+              <div className="mt-4 text-lg">
+                <p className="text-muted-foreground">Pilihan alat</p>
+                <DaftarAlat alat={t.alat} className="mt-1 font-semibold text-biru-tua" />
+              </div>
             </div>
             <div className="self-start bg-kabut p-5 sm:p-6">
               <h3 className="text-base font-semibold">Contoh perintah</h3>
@@ -62,7 +66,8 @@ export default function HalamanPanduanAi() {
         ))}
         <p className="mt-8 max-w-3xl text-muted-foreground">
           Ini panduan umum, dan alat yang dipakai di kelas bisa berbeda. Fitur, harga, dan batas pemakaian tiap alat bisa
-          berubah, jadi cek situs resminya sebelum berlangganan.
+          berubah, jadi cek situs resminya sebelum berlangganan. Logo adalah milik perusahaan masing-masing dan bukan tanda
+          kerja sama.
         </p>
       </div>
 

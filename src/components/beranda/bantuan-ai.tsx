@@ -1,5 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
+import { DaftarAlat } from "@/components/panduan/daftar-alat";
 import { tugasAi } from "@/data/panduan-ai";
 
 export function BantuanAi() {
@@ -15,7 +16,7 @@ export function BantuanAi() {
             <Link href={`/panduan-ai#${t.id}`} className="group flex min-h-14 items-center justify-between gap-4 py-3">
               <span>
                 <span className="block text-lg font-semibold group-hover:text-biru">{t.tugas}</span>
-                <span className="text-muted-foreground">{t.alat.join(", ")}</span>
+                <DaftarAlat alat={t.alat} className="mt-1.5 text-muted-foreground" />
               </span>
               <ArrowRight aria-hidden className="size-5 shrink-0 text-biru" />
             </Link>
