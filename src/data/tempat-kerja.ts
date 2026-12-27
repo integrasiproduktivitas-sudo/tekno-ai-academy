@@ -10,7 +10,7 @@ export const tempatBekerja: TempatKerja[] = [
   { nama: "CIMB Niaga", logo: "cimb-niaga" },
   { nama: "Bank Syariah Indonesia", logo: "bsi" },
   { nama: "Lintasarta", logo: "lintasarta" },
-  { nama: "Jasa Raharja" },
+  { nama: "Jasa Raharja", logo: "jasa-raharja" },
   { nama: "Badan Pusat Statistik", logo: "bps" },
   { nama: "Badan Gizi Nasional", logo: "badan-gizi-nasional" },
   { nama: "Mayora Indah", logo: "mayora" },

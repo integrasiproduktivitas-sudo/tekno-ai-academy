@@ -21,9 +21,10 @@ export function UmkmEkosistem() {
   return (
     <section aria-labelledby="judul-umkm" className="bg-kabut">
       <div className="wadah py-14 lg:py-20">
-        <h2 id="judul-umkm" className="max-w-3xl text-4xl sm:text-5xl">UMKM dalam ekosistem {situs.induk.nama}</h2>
+        <h2 id="judul-umkm" className="max-w-3xl text-4xl sm:text-5xl">{daftarUmkm.length} UMKM sudah belajar AI bersama kami</h2>
         <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-          Di antara mereka ada yang sudah belajar memakai AI dan membuat website untuk usahanya. Usaha Anda bisa mulai juga.
+          Pelaku usaha dalam ekosistem {situs.induk.nama} ini belajar memakai AI dan membuat website untuk usahanya. Usaha
+          Anda bisa mulai juga.
         </p>
         <div className="mt-8"><Deretan daftar={daftarUmkm.slice(0, jumlahUmkmDiDepan)} /></div>
         <details className="group mt-2">
