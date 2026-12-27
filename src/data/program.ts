@@ -4,7 +4,9 @@ import fotoBesar from "../../public/foto/kelas-besar.jpg";
 import fotoMeja from "../../public/foto/kelas-proyek.jpg";
 import fotoMandiri from "../../public/foto/latihan-mandiri.jpg";
 import fotoPraktik from "../../public/foto/praktik-di-kelas.jpg";
-import fotoPresentasi from "../../public/foto/presentasi-usaha.jpg";
+import fotoPamerMeja from "../../public/foto/pameran-meja.jpg";
+import fotoPamerRobot from "../../public/foto/pameran-robot.jpg";
+import fotoPamerSensor from "../../public/foto/pameran-sensor.jpg";
 import fotoRuang from "../../public/foto/ruang-praktik.jpg";
 import fotoDiskusi from "../../public/foto/diskusi-tim.jpg";
 import fotoKelas from "../../public/foto/kelas-laptop.jpg";
@@ -37,7 +39,7 @@ export type Program = {
   foto: { src: StaticImageData; alt: string };
   /** Bahan yang diterima peserta. */
   didapat: string[];
-  /** Tiga foto suasana kelas. */
+  /** Tiga foto suasana kelas dan kegiatan. */
   galeri: { src: StaticImageData; alt: string }[];
   format: FormatBelajar[];
   biaya: string;
@@ -136,7 +138,7 @@ export const daftarProgram: Program[] = [
     galeri: [
       { src: fotoBesar, alt: "Peserta belajar bersama di beberapa meja" },
       { src: fotoMeja, alt: "Peserta duduk berhadapan dan bekerja dengan laptop" },
-      { src: fotoKelas, alt: "Peserta mengikuti materi di layar sambil praktik" },
+      { src: fotoPamerMeja, alt: "Portofolio website ditampilkan di layar stan Link Productive saat pameran" },
     ],
     format: ["online", "offline"],
     biaya: PERLU_DIISI,
@@ -228,8 +230,8 @@ export const daftarProgram: Program[] = [
       "Grup konsultasi penerapan AI",
     ],
     galeri: [
-      { src: fotoPresentasi, alt: "Pembahasan contoh produk di layar kelas" },
-      { src: fotoKelas, alt: "Peserta mengikuti materi di layar sambil praktik" },
+      { src: fotoPamerSensor, alt: "Dua orang melihat demo sensor mesin di pameran Manufacturing Indonesia Series 2026" },
+      { src: fotoPamerRobot, alt: "Lengan robot yang dipamerkan di Manufacturing Indonesia Series 2026" },
       { src: fotoDiskusi, alt: "Peserta berdiskusi di sekeliling meja kelas" },
     ],
     format: ["online", "offline"],

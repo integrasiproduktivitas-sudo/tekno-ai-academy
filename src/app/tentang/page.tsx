@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import foto from "../../../public/foto/sesi-mentor.jpg";
+import fotoStan from "../../../public/foto/pameran-stan.jpg";
 import { Ajakan } from "@/components/beranda/ajakan";
 import { domainSitus, situs } from "@/config/site";
 
@@ -12,11 +13,12 @@ export const metadata: Metadata = {
   alternates: domainSitus ? { canonical: "/tentang" } : undefined,
 };
 
-/* Sumber: linkproductive.com/vision-mission */
+/* Sumber: linkproductive.com/vision-mission dan linkproductive.com/kabar-2026 */
 const perjalanan = [
   { tahun: "2014", isi: "Mulai membuat website dan aplikasi untuk UMKM bersama mahasiswa." },
   { tahun: "2016", isi: "Mulai rutin mengadakan pelatihan berbasis proyek untuk mahasiswa di beberapa kota." },
   { tahun: "2021", isi: "PT Integrasi Produktivitas Indonesia dibentuk dengan merek Link Productive." },
+  { tahun: "2026", isi: "Membuka stan di Manufacturing Indonesia Series, JIExpo Kemayoran, dan memamerkan sistem AI dan IoT untuk industri." },
 ];
 
 const caraMengajar = [
@@ -49,7 +51,15 @@ export default function HalamanTentang() {
 
       <section aria-labelledby="judul-induk" className="atas-navy bg-tinta text-white">
         <div className="wadah grid gap-6 py-14 lg:grid-cols-[1fr_1.7fr] lg:gap-14 lg:py-20">
-          <h2 id="judul-induk" className="text-4xl sm:text-5xl">Bagian dari Link Productive</h2>
+          <div>
+            <h2 id="judul-induk" className="text-4xl sm:text-5xl">Bagian dari Link Productive</h2>
+            <Image
+              src={fotoStan}
+              alt="Stan Link Productive di pameran Manufacturing Indonesia Series 2026"
+              sizes="(min-width: 1024px) 380px, 100vw"
+              className="mt-8 aspect-[4/3] w-full object-cover"
+            />
+          </div>
           <div className="text-lg">
             <p>
               {situs.nama} berada dalam ekosistem {situs.induk.nama}, yang dikelola {situs.induk.badanHukum}.
