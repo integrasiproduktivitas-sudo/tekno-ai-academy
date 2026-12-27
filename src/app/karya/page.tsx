@@ -2,7 +2,7 @@ import { ArrowUpRight, Check } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Ajakan } from "@/components/beranda/ajakan";
-import { GambarKarya } from "@/components/karya/gambar-karya";
+import { GambarKarya, LogoKarya } from "@/components/karya/gambar-karya";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
 import { domainSitus, situs } from "@/config/site";
 import { jumlahKarya, karyaIndustri, karyaLain, karyaToko, karyaUtama } from "@/data/karya";
@@ -87,14 +87,15 @@ export default function HalamanKarya() {
 
       <section aria-labelledby="judul-lain" className="wadah py-14 lg:py-20">
         <h2 id="judul-lain" className="text-3xl sm:text-4xl">Website usaha dan akademi lainnya</h2>
-        <dl className="mt-8 grid gap-x-12 md:grid-cols-2">
+        <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-6 lg:grid-cols-3">
           {karyaLain.map((k) => (
-            <div key={k.nama} className="border-t border-border py-4">
-              <dt className="font-judul text-xl font-bold">{k.nama}</dt>
-              <dd className="mt-1 text-muted-foreground">{k.guna}</dd>
-            </div>
+            <li key={k.id}>
+              {k.logo === undefined ? <GambarKarya karya={k} /> : <LogoKarya nama={k.nama} logo={k.logo} />}
+              <h3 className="mt-3 text-lg leading-tight sm:text-xl">{k.nama}</h3>
+              <p className="mt-1 text-muted-foreground">{k.guna}</p>
+            </li>
           ))}
-        </dl>
+        </ul>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
           <TombolWhatsApp pesan={`Halo ${situs.nama}, saya melihat karya peserta dan ingin belajar membuat website.`}>
             Saya mau bisa membuat website
