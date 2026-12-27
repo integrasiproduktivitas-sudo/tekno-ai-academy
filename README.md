@@ -15,6 +15,7 @@ Website Tekno AI Academy, bagian dari ekosistem Link Productive.
 | Logo tempat kerja dan magang alumni | `src/data/tempat-kerja.ts`, logo di `public/logo/tempat-kerja/` |
 | Merek ekosistem (peluang magang) | `src/data/ekosistem.ts`, logo di `public/logo/ekosistem/` |
 | Logo UMKM dalam ekosistem | `src/data/umkm.ts`, logo di `public/logo/umkm/` |
+| Karya web peserta | `src/data/karya.ts`, gambar di `public/karya/` |
 | Foto | `public/foto/` |
 | Logo | `public/logo-tekno-ai.png` (untuk latar gelap) |
 | Warna | bagian atas `src/app/globals.css` |

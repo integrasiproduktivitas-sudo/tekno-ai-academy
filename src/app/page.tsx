@@ -9,6 +9,7 @@ import { BagianFaq } from "@/components/beranda/faq";
 import { Hero } from "@/components/beranda/hero";
 import { RingkasKarier } from "@/components/beranda/ringkas-karier";
 import { UmkmEkosistem } from "@/components/beranda/umkm-ekosistem";
+import { KaryaPeserta } from "@/components/beranda/karya-peserta";
 import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { DataTerstruktur } from "@/components/data-terstruktur";
 import { domainSitus } from "@/config/site";
@@ -29,6 +30,7 @@ export default function Beranda() {
       <EmpatProgram />
       <PelatihanGratis />
       <CaraBelajar />
+      <KaryaPeserta />
       <CeritaAlumni />
       <BantuanAi />
       <RingkasKarier />
