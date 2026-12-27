@@ -4,7 +4,7 @@ import { tugasAi } from "@/data/panduan-ai";
 
 export function BantuanAi() {
   return (
-    <section aria-labelledby="judul-bantuan" className="wadah grid gap-8 pb-16 lg:grid-cols-[1fr_1.7fr] lg:gap-14 lg:pb-24">
+    <section aria-labelledby="judul-bantuan" className="wadah grid gap-8 py-16 lg:grid-cols-[1fr_1.7fr] lg:gap-14 lg:py-24">
       <div>
         <h2 id="judul-bantuan" className="text-4xl sm:text-5xl">AI bisa bantu apa di pekerjaan Anda?</h2>
         <p className="mt-4 text-lg text-muted-foreground">Lihat pilihan alat dan contoh perintah yang bisa langsung dicoba.</p>

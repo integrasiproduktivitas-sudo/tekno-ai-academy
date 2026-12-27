@@ -7,9 +7,19 @@ export const faqUmum: Faq[] = [
       "Bisa. Tiga program AI tidak membutuhkan kemampuan coding. Program Web Developer for Business dimulai dari dasar dan naik bertahap.",
   },
   {
+    tanya: "Saya gaptek. Apakah bisa mengikuti?",
+    jawab:
+      "Bisa. Materi dimulai dari nol dengan bahasa yang mudah diikuti, dan mentor mendampingi saat Anda buntu. Kalau masih ragu, coba pelatihan gratisnya dulu.",
+  },
+  {
+    tanya: "Apa bedanya dengan belajar sendiri dari video?",
+    jawab:
+      "Di kelas Anda mengerjakan proyek, bukan hanya menonton. Mentor membantu saat Anda buntu dan memberi masukan pada hasil kerja Anda.",
+  },
+  {
     tanya: "Bagaimana memilih program yang tepat?",
     jawab:
-      "Mulai dari pekerjaan Anda. Pilih profesi di bagian atas halaman ini untuk melihat program yang cocok, atau ceritakan kebutuhan Anda lewat WhatsApp. Konsultasinya gratis.",
+      "Jawab tiga pertanyaan singkat di bagian atas halaman ini untuk melihat program yang cocok, atau ceritakan kebutuhan Anda lewat WhatsApp. Konsultasinya gratis.",
   },
   {
     tanya: "Kelasnya online atau offline?",
@@ -19,6 +29,15 @@ export const faqUmum: Faq[] = [
   {
     tanya: "Berapa biayanya?",
     jawab: "Tanyakan lewat WhatsApp. Kami jelaskan biaya program yang Anda minati, dan konsultasinya gratis.",
+  },
+  {
+    tanya: "Apa saja yang saya terima?",
+    jawab:
+      "Tergantung programnya, misalnya modul digital, template prompt, atau kode sumber proyek, ditambah grup untuk bertanya. Daftar lengkapnya ada di halaman tiap program.",
+  },
+  {
+    tanya: "Boleh bertanya dulu sebelum mendaftar?",
+    jawab: "Boleh. Konsultasinya gratis. Ceritakan pekerjaan Anda dan hal yang ingin dibereskan, lalu kami bantu pilihkan programnya.",
   },
   {
     tanya: "Apakah ada kelas percobaan?",
@@ -36,6 +55,6 @@ export const faqUmum: Faq[] = [
   {
     tanya: "Bisa untuk pelatihan tim perusahaan?",
     jawab:
-      "Bisa. Buka halaman Untuk Perusahaan dan isi form penawaran, atau ceritakan kebutuhan tim Anda lewat WhatsApp.",
+      "Bisa. Buka halaman Perusahaan dan isi form penawaran, atau ceritakan kebutuhan tim Anda lewat WhatsApp.",
   },
 ];

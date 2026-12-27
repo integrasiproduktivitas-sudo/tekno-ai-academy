@@ -15,7 +15,7 @@ export function PelatihanGratis() {
             Terbuka untuk mahasiswa, lulusan baru, calon wirausaha, dan siapa pun yang ingin menambah keterampilan.
           </p>
           <p className="mt-4 text-lg font-semibold">Tempat terbatas setiap minggu.</p>
-          <TombolWhatsApp gratis className="mt-7">Tanya jadwal gratis</TombolWhatsApp>
+          <TombolWhatsApp gratis className="mt-7">Ikut pelatihan gratis</TombolWhatsApp>
         </div>
         <Image
           src={foto}

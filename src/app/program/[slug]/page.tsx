@@ -7,10 +7,10 @@ import { Ajakan } from "@/components/beranda/ajakan";
 import { ContohInspeksi, ContohKantor, ContohPrompt, ContohWebsite } from "@/components/beranda/contoh-latihan";
 import { BagianFaq } from "@/components/beranda/faq";
 import { DataTerstruktur } from "@/components/data-terstruktur";
+import { AlumniProgram } from "@/components/program/alumni-program";
 import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
 import { domainSitus, sudahDiisi } from "@/config/site";
-import { daftarAlumni } from "@/data/alumni";
 import { ambilProgram, daftarProgram, type SlugProgram } from "@/data/program";
 import { skemaKursus } from "@/lib/seo";
 
@@ -79,7 +79,10 @@ export default async function DetailProgram({ params }: Props) {
           <h1 className="mt-3 text-[2.5rem] leading-[1.08] font-extrabold text-biru sm:text-6xl">{p.nama}</h1>
           <p className="mt-4 max-w-xl text-xl font-medium text-balance sm:text-2xl">{p.janji}</p>
           <p className="mt-4 max-w-xl text-lg text-muted-foreground">{p.ringkasan}</p>
-          <TombolWhatsApp program={p.nama} className="mt-7 hidden lg:inline-flex">Konsultasi program ini</TombolWhatsApp>
+          <div className="mt-7 hidden gap-3 lg:flex">
+            <TombolWhatsApp program={p.nama} tanya="biaya">Tanya biaya</TombolWhatsApp>
+            <TombolWhatsApp program={p.nama} tanya="jadwal" variant="outline" className="border-biru text-biru">Cek jadwal</TombolWhatsApp>
+          </div>
         </div>
         <Image
           src={p.foto.src}
@@ -133,11 +136,6 @@ export default async function DetailProgram({ params }: Props) {
             <ul className="mt-4">
               {p.hasil.map((h) => <li key={h} className="border-t border-biru/30 py-4 text-xl font-medium">{h}</li>)}
             </ul>
-            {daftarAlumni.some((a) => a.program === p.slug) && (
-              <Link href={`/alumni?program=${p.slug}`} className="mt-3 inline-flex min-h-11 items-center gap-1.5 font-semibold text-biru underline-offset-4 hover:underline">
-                Lihat alumni program ini <ArrowRight aria-hidden className="size-4" />
-              </Link>
-            )}
           </div>
           <figure>
             {contoh[p.slug]}
@@ -165,6 +163,8 @@ export default async function DetailProgram({ params }: Props) {
           ))}
         </div>
       </section>
+
+      <AlumniProgram slug={p.slug} />
 
       <BagianFaq
         daftar={[

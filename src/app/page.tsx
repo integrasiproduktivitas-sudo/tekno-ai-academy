@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { Ajakan } from "@/components/beranda/ajakan";
 import { BantuanAi } from "@/components/beranda/bantuan-ai";
+import { CariProgram } from "@/components/beranda/cari-program";
 import { CaraBelajar } from "@/components/beranda/cara-belajar";
 import { CeritaAlumni } from "@/components/beranda/cerita-alumni";
 import { EmpatProgram } from "@/components/beranda/empat-program";
 import { BagianFaq } from "@/components/beranda/faq";
 import { Hero } from "@/components/beranda/hero";
-import { PilihProfesi } from "@/components/beranda/pilih-profesi";
 import { RingkasKarier } from "@/components/beranda/ringkas-karier";
 import { PelatihanGratis } from "@/components/pelatihan-gratis";
 import { DataTerstruktur } from "@/components/data-terstruktur";
@@ -23,13 +23,13 @@ export default function Beranda() {
     <>
       <DataTerstruktur data={skemaOrganisasi()} />
       <Hero />
-      <PilihProfesi />
+      <CariProgram />
       <EmpatProgram />
+      <PelatihanGratis />
       <CaraBelajar />
+      <CeritaAlumni />
       <BantuanAi />
       <RingkasKarier />
-      <CeritaAlumni />
-      <PelatihanGratis />
       <BagianFaq daftar={faqUmum} />
       <Ajakan />
     </>

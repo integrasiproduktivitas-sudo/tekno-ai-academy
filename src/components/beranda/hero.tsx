@@ -6,6 +6,7 @@ import fotoPraktik from "../../../public/foto/praktik-di-kelas.jpg";
 import fotoMentor from "../../../public/foto/sesi-mentor.jpg";
 import { Potret } from "@/components/alumni/potret";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
+import { Button } from "@/components/ui/button";
 import { situs } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
 import { cn } from "@/lib/utils";
@@ -45,7 +46,13 @@ export function Hero() {
               {situs.induk.nama}
             </a>
           </p>
-          <TombolWhatsApp className="mt-7 hidden lg:inline-flex" />
+          <div className="mt-7 hidden flex-wrap gap-3 lg:flex">
+            <TombolWhatsApp gratis>Ikut pelatihan gratis</TombolWhatsApp>
+            <Button asChild variant="outline" size="xl" className="border-perak bg-transparent hover:bg-white/10 hover:text-white">
+              <a href="#cari-program">Cari program yang cocok</a>
+            </Button>
+          </div>
+          <p className="mt-2 text-perak lg:mt-3">Pelatihan gratis: tempat terbatas setiap minggu.</p>
         </div>
         <div className="grid aspect-[4/5] grid-cols-4 grid-rows-5 gap-1.5 sm:gap-2">
           {fotoKelas.map((f) => (

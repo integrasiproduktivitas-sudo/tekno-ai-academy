@@ -27,3 +27,34 @@ export const daftarProfesi: Profesi[] = [
   { id: "hse", label: "HSE", utama: "ai-industry-smart-manufacturing", latihan: "mengenali risiko dan mencatat inspeksi keselamatan secara digital" },
   { id: "maintenance", label: "Maintenance", utama: "ai-industry-smart-manufacturing", latihan: "memantau kondisi mesin dan mengatur jadwal perawatan" },
 ];
+
+/** Pertanyaan kedua di kuis "Program mana yang cocok". */
+export type Tujuan = {
+  id: string;
+  label: string;
+  /** Program tetap untuk tujuan ini. Kosongkan bila mengikuti pekerjaan. */
+  program?: SlugProgram;
+};
+
+export const daftarTujuan: Tujuan[] = [
+  { id: "cepat", label: "Mempercepat pekerjaan harian" },
+  { id: "data", label: "Merapikan data dan laporan" },
+  { id: "website", label: "Membuat website atau proyek IoT", program: "web-developer-for-business" },
+  { id: "promosi", label: "Membuat promosi dan video", program: "ai-business-productivity" },
+  { id: "belum-tahu", label: "Belum tahu, mau lihat dulu" },
+];
+
+export const caraBelajar = [
+  { id: "online", label: "Online" },
+  { id: "offline", label: "Tatap muka" },
+  { id: "bebas", label: "Keduanya boleh" },
+];
+
+/** Tujuan didahulukan, lalu pekerjaan. Program yang tidak terpilih menjadi pilihan lain. */
+export function sarankanProgram(profesi: Profesi, tujuan: Tujuan): { utama: SlugProgram; alternatif?: SlugProgram } {
+  const bukanWebsite = tujuan.id === "cepat" || tujuan.id === "data";
+  const utama =
+    tujuan.program ??
+    (bukanWebsite && profesi.utama === "web-developer-for-business" ? "ai-business-productivity" : profesi.utama);
+  return { utama, alternatif: utama === profesi.utama ? profesi.alternatif : profesi.utama };
+}
