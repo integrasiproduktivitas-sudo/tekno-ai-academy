@@ -109,23 +109,19 @@ export const karyaIndustri: (Karya & { untuk: string })[] = [
   { id: "compliance-guard", nama: "Compliance Guard", untuk: "BPJS Kesehatan", jenis: "Pengawasan kepatuhan", guna: "Enam modul pengawasan pemberi kerja, deteksi risiko, peringatan dini, dan jejak audit." },
 ];
 
-/**
- * Website usaha dan akademi lainnya.
- * `logo` dipakai selama tangkapan layar belum ada. Kalau gambarnya sudah ada di
- * public/karya/<id>.webp, hapus `logo` supaya tangkapan layarnya yang tampil.
- */
-export const karyaLain: { id: string; nama: string; guna: string; logo?: string }[] = [
+/** Website usaha dan akademi lainnya. Gambarnya di public/karya/<id>.webp. */
+export const karyaLain: { id: string; nama: string; guna: string }[] = [
   { id: "sunflowers-accessories", nama: "Sunflower’s Accessories", guna: "Galeri aksesori buatan tangan yang nyaman dibuka di HP." },
   { id: "resika-aroma-nusantara", nama: "Resika Aroma Nusantara", guna: "Profil usaha parfum laundry, testimoni, dan pemesanan." },
-  { id: "anadeva-batik", nama: "Anadeva Batik", guna: "Katalog batik, cerita di balik motif, dan pemesanan.", logo: "umkm/anadeva-batik" },
-  { id: "batique-batik", nama: "Batique Batik", guna: "Katalog, pemesanan, dan materi belajar membatik.", logo: "umkm/batique-batik" },
-  { id: "productive-bean", nama: "Productive Bean Academy", guna: "Info kelas barista, pendaftaran daring, dan data peserta.", logo: "ekosistem/productive-bean" },
-  { id: "bisapreneur", nama: "BisaPreneur Academy", guna: "Info kelas wirausaha, dengan dasbor peserta dan alumni.", logo: "ekosistem/bisapreneur" },
-  { id: "keniken-wedang-djawa", nama: "Keniken Wedang Djawa", guna: "Info minuman rempah, profil usaha, dan testimoni.", logo: "umkm/keniken-wedang-djawa" },
-  { id: "keranjang-janganan", nama: "Keranjang Janganan Jogja", guna: "Katalog sayur, buah, dan olahan pangan lokal.", logo: "umkm/keranjang-janganan" },
-  { id: "merawang-farm", nama: "Merawang Farm", guna: "Katalog ayam dan telur kampung, dengan kontak pemesanan.", logo: "umkm/merawang-farm" },
-  { id: "sadermo", nama: "Sadermo Cetak & Sablon", guna: "Layanan cetak dan sablon, contoh hasil, dan pemesanan.", logo: "umkm/sadermo" },
-  { id: "seserahan-manten", nama: "Seserahan Manten", guna: "Galeri hantaran pernikahan, testimoni, dan pemesanan.", logo: "" },
+  { id: "anadeva-batik", nama: "Anadeva Batik", guna: "Katalog batik, cerita di balik motif, dan pemesanan." },
+  { id: "batique-batik", nama: "Batique Batik", guna: "Katalog, pemesanan, dan materi belajar membatik." },
+  { id: "productive-bean", nama: "Productive Bean Academy", guna: "Info kelas barista, pendaftaran daring, dan data peserta. Dulu bernama Baristara Academy." },
+  { id: "bisapreneur", nama: "BisaPreneur Academy", guna: "Info kelas wirausaha, dengan dasbor peserta dan alumni." },
+  { id: "keniken-wedang-djawa", nama: "Keniken Wedang Djawa", guna: "Info minuman rempah, profil usaha, dan testimoni." },
+  { id: "keranjang-janganan", nama: "Keranjang Janganan Jogja", guna: "Katalog sayur, buah, dan olahan pangan lokal." },
+  { id: "merawang-farm", nama: "Merawang Farm", guna: "Katalog ayam dan telur kampung, dengan kontak pemesanan." },
+  { id: "sadermo", nama: "Sadermo Cetak & Sablon", guna: "Layanan cetak dan sablon, contoh hasil, dan pemesanan." },
+  { id: "seserahan-manten", nama: "Seserahan Manten", guna: "Galeri hantaran pernikahan, testimoni, dan pemesanan." },
 ];
 
 export const jumlahKarya = karyaUtama.length + karyaToko.length + karyaIndustri.length + karyaLain.length;

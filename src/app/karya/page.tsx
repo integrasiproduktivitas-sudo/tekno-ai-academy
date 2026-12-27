@@ -2,7 +2,7 @@ import { ArrowUpRight, Check } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Ajakan } from "@/components/beranda/ajakan";
-import { GambarKarya, LogoKarya } from "@/components/karya/gambar-karya";
+import { GambarKarya } from "@/components/karya/gambar-karya";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
 import { domainSitus, situs } from "@/config/site";
 import { jumlahKarya, karyaIndustri, karyaLain, karyaToko, karyaUtama } from "@/data/karya";
@@ -90,7 +90,7 @@ export default function HalamanKarya() {
         <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-6 lg:grid-cols-3">
           {karyaLain.map((k) => (
             <li key={k.id}>
-              {k.logo === undefined ? <GambarKarya karya={k} /> : <LogoKarya nama={k.nama} logo={k.logo} />}
+              <GambarKarya karya={k} />
               <h3 className="mt-3 text-lg leading-tight sm:text-xl">{k.nama}</h3>
               <p className="mt-1 text-muted-foreground">{k.guna}</p>
             </li>
