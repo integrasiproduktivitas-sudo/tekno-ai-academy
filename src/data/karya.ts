@@ -109,8 +109,11 @@ export const karyaIndustri: (Karya & { untuk: string })[] = [
   { id: "compliance-guard", nama: "Compliance Guard", untuk: "BPJS Kesehatan", jenis: "Pengawasan kepatuhan", guna: "Enam modul pengawasan pemberi kerja, deteksi risiko, peringatan dini, dan jejak audit." },
 ];
 
-/** Website usaha dan akademi lainnya. Gambarnya di public/karya/<id>.webp. */
+/** Website dan platform lainnya. Gambarnya di public/karya/<id>.webp. */
 export const karyaLain: { id: string; nama: string; guna: string }[] = [
+  { id: "mangrove-link", nama: "Mangrove Link", guna: "Pemantauan proyek penanaman mangrove dan dampak sosialnya, terbuka untuk semua pihak." },
+  { id: "smart-productive", nama: "Smart Productive LinkPro", guna: "Dasbor produktivitas dan kalkulator waktu henti mesin untuk lini produksi." },
+  { id: "linkpro-media", nama: "LinkPro Media", guna: "Portal berita dengan kategori, pencarian, simpan artikel, dan mode gelap." },
   { id: "sunflowers-accessories", nama: "Sunflower’s Accessories", guna: "Galeri aksesori buatan tangan yang nyaman dibuka di HP." },
   { id: "resika-aroma-nusantara", nama: "Resika Aroma Nusantara", guna: "Profil usaha parfum laundry, testimoni, dan pemesanan." },
   { id: "anadeva-batik", nama: "Anadeva Batik", guna: "Katalog batik, cerita di balik motif, dan pemesanan." },

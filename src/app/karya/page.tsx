@@ -86,7 +86,7 @@ export default function HalamanKarya() {
       </section>
 
       <section aria-labelledby="judul-lain" className="wadah py-14 lg:py-20">
-        <h2 id="judul-lain" className="text-3xl sm:text-4xl">Website usaha dan akademi lainnya</h2>
+        <h2 id="judul-lain" className="text-3xl sm:text-4xl">Website dan platform lainnya</h2>
         <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-6 lg:grid-cols-3">
           {karyaLain.map((k) => (
             <li key={k.id}>
