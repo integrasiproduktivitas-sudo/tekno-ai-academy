@@ -17,7 +17,7 @@ export function AlumniProgram({ slug }: { slug: SlugProgram }) {
       <ul className="mt-8 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:mt-10">
         {tampil.map((a) => (
           <li key={a.id} className="grid grid-cols-[6.5rem_1fr] gap-x-5 sm:grid-cols-[8rem_1fr]">
-            <Potret alumni={a} sizes="128px" className="self-start" />
+            <Potret alumni={a} className="self-start" />
             <div>
               <h3 className="text-xl leading-snug">{a.nama}</h3>
               <p className="text-muted-foreground">{a.kampus}</p>

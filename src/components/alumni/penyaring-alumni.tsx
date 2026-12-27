@@ -61,7 +61,7 @@ export function TampilanAlumni({ kelompok, pilihan = "" }: { kelompok: Kelompok[
               <div className="grid gap-x-10 gap-y-9 sm:grid-cols-2">
                 {k.cerita.map((a) => (
                   <article key={a.id} className="grid grid-cols-[6.5rem_1fr] gap-x-5">
-                    <Potret alumni={a} sizes="104px" className="self-start" />
+                    <Potret alumni={a} className="self-start" />
                     <div>
                       <h3 className="text-xl leading-snug">{a.nama}</h3>
                       <p className="text-muted-foreground">{a.kampus}</p>

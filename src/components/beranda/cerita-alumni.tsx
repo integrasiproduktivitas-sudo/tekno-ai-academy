@@ -21,7 +21,7 @@ export function CeritaAlumni() {
         <div className="mt-10 grid gap-10 md:grid-cols-3 md:gap-8">
           {utama.map((a) => (
             <article key={a.id} className="grid grid-cols-[7rem_1fr] gap-x-5 md:block">
-              <Potret alumni={a} sizes="(min-width: 768px) 340px, 112px" className="self-start md:aspect-square" />
+              <Potret alumni={a} className="self-start md:aspect-square" />
               <div className="md:mt-5">
                 <h3 className="text-2xl">{a.nama}</h3>
                 <p className="text-muted-foreground">{a.kampus}</p>
@@ -37,7 +37,7 @@ export function CeritaAlumni() {
         </div>
         <ul className="mt-12 grid grid-cols-5 gap-1.5 sm:grid-cols-9 sm:gap-2">
           {lainnya.map((a) => (
-            <li key={a.id}><Potret alumni={a} sizes="(min-width: 1024px) 116px, (min-width: 640px) 11vw, 19vw" /></li>
+            <li key={a.id}><Potret alumni={a} /></li>
           ))}
           <li className="col-span-3 sm:hidden">
             <Link href="/alumni" className="flex h-full items-center justify-center gap-1.5 bg-biru px-3 text-center font-semibold text-white">

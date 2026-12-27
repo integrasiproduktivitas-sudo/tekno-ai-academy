@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# dibuat oleh scripts/kecilkan-foto.mjs
+/public/foto-web/

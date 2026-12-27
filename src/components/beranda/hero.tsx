@@ -72,7 +72,7 @@ export function Hero() {
           {potret.map(({ id, kotak }) => {
             const alumni = daftarAlumni.find((a) => a.id === id);
             return alumni && (
-              <Potret key={id} alumni={alumni} sizes="(min-width: 1024px) 140px, 25vw" className={cn("aspect-auto", kotak)} />
+              <Potret key={id} alumni={alumni} className={cn("aspect-auto", kotak)} />
             );
           })}
         </div>

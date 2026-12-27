@@ -38,7 +38,7 @@ export function PeluangMagang() {
                     alt=""
                     width={480}
                     height={204}
-                    sizes="(min-width: 1024px) 260px, (min-width: 640px) 31vw, 46vw"
+                    unoptimized
                     className="w-full bg-white"
                   />
                   <p className="mt-2.5 leading-snug font-semibold">{m.nama}</p>

@@ -7,7 +7,7 @@ import { situs } from "@/config/site";
 export function Logo() {
   return (
     <Link href="/" className="inline-flex min-h-12 items-center">
-      <Image src={logo} alt={`${situs.nama}, beranda`} sizes="132px" className="h-12 w-auto" />
+      <Image src={logo} alt={`${situs.nama}, beranda`} unoptimized className="h-12 w-auto" />
     </Link>
   );
 }

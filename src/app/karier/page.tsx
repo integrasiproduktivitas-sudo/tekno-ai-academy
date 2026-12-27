@@ -78,7 +78,7 @@ export default function HalamanKarier() {
                     <ul className="mt-3 grid gap-5 sm:grid-cols-2">
                       {alumni.map((a) => (
                         <li key={a.id} className="grid grid-cols-[4.5rem_1fr] gap-4">
-                          <Potret alumni={a} sizes="72px" className="self-start" />
+                          <Potret alumni={a} className="self-start" />
                           <div className="[&>p]:mt-1"><p className="font-semibold">{a.nama}</p><KarierAlumni alumni={a} /></div>
                         </li>
                       ))}

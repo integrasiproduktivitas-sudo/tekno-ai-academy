@@ -17,7 +17,7 @@ export function LogoTempat({ daftar, bernama }: Props) {
               alt={bernama ? "" : t.nama}
               width={480}
               height={210}
-              sizes={bernama ? "(min-width: 1024px) 210px, (min-width: 640px) 31vw, 46vw" : "(min-width: 1024px) 150px, (min-width: 640px) 18vw, 30vw"}
+              unoptimized
               className="w-full"
             />
             {bernama && <p className="mt-2 leading-snug">{t.nama}</p>}
