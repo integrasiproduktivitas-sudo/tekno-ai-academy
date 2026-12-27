@@ -1,9 +1,7 @@
 import Image, { type StaticImageData } from "next/image";
-import fotoBesar from "../../../public/foto/kelas-besar.jpg";
-import fotoLaptop from "../../../public/foto/kelas-laptop.jpg";
-import fotoProyek from "../../../public/foto/kelas-proyek.jpg";
-import fotoPraktik from "../../../public/foto/praktik-di-kelas.jpg";
-import fotoMentor from "../../../public/foto/sesi-mentor.jpg";
+import fotoIot from "../../../public/foto/beranda-iot.jpg";
+import fotoLaptop from "../../../public/foto/beranda-laptop.jpg";
+import fotoPraktik from "../../../public/foto/beranda-praktik.jpg";
 import { Potret } from "@/components/alumni/potret";
 import { TombolWhatsApp } from "@/components/tombol-whatsapp";
 import { Button } from "@/components/ui/button";
@@ -11,20 +9,18 @@ import { situs } from "@/config/site";
 import { daftarAlumni } from "@/data/alumni";
 import { cn } from "@/lib/utils";
 
-/** Foto kolase: `kotak` mengatur letaknya di kisi 4 kolom x 5 baris. */
-const fotoKelas: { src: StaticImageData; alt: string; kotak: string; posisi?: string; utama?: boolean }[] = [
-  { src: fotoPraktik, alt: "Peserta bekerja dengan laptop masing-masing di satu meja kelas", kotak: "col-start-1 col-span-3 row-start-1 row-span-2", utama: true },
-  { src: fotoMentor, alt: "Mentor menjelaskan materi kepada peserta di depan layar", kotak: "col-start-1 col-span-2 row-start-3", posisi: "object-[50%_52%]" },
-  { src: fotoLaptop, alt: "Peserta berlatih dengan laptop mengelilingi meja", kotak: "col-start-3 col-span-2 row-start-3 row-span-2" },
-  { src: fotoBesar, alt: "Suasana kelas dengan peserta di beberapa meja", kotak: "col-start-2 col-span-3 row-start-5", posisi: "object-[50%_46%]" },
-  { src: fotoProyek, alt: "Peserta mengerjakan proyek bersama di meja panjang", kotak: "col-start-2 row-start-4" },
+/** Foto kolase: `kotak` mengatur letaknya di kisi 12 kolom x 4 baris. */
+const fotoKelas: { src: StaticImageData; alt: string; kotak: string; posisi: string; utama?: boolean }[] = [
+  { src: fotoPraktik, alt: "Peserta bekerja dengan laptop masing-masing di satu meja kelas", kotak: "col-start-1 col-span-9 row-start-1 row-span-2", posisi: "object-[50%_82%]", utama: true },
+  { src: fotoIot, alt: "Tangan merakit layar kecil dan kabel untuk perangkat IoT", kotak: "col-start-4 col-span-4 row-start-3 row-span-2", posisi: "object-center" },
+  { src: fotoLaptop, alt: "Peserta berlatih dengan laptop mengelilingi meja", kotak: "col-start-8 col-span-5 row-start-3 row-span-2", posisi: "object-[62%_50%]" },
 ];
 
 const potret = [
-  { id: "hervi-nur-rahmandien", kotak: "col-start-4 row-start-1" },
-  { id: "vania-talitha-veda", kotak: "col-start-4 row-start-2" },
-  { id: "wita-astika-noveza", kotak: "col-start-1 row-start-4" },
-  { id: "muhammad-fajrul-khaq", kotak: "col-start-1 row-start-5" },
+  { id: "hervi-nur-rahmandien", kotak: "col-start-10 col-span-3 row-start-1" },
+  { id: "vania-talitha-veda", kotak: "col-start-10 col-span-3 row-start-2" },
+  { id: "wita-astika-noveza", kotak: "col-start-1 col-span-3 row-start-3" },
+  { id: "muhammad-fajrul-khaq", kotak: "col-start-1 col-span-3 row-start-4" },
 ];
 
 export function Hero() {
@@ -54,7 +50,7 @@ export function Hero() {
           </div>
           <p className="mt-2 text-perak lg:mt-3">Pelatihan gratis: tempat terbatas setiap minggu.</p>
         </div>
-        <div className="grid aspect-[4/5] grid-cols-4 grid-rows-5 gap-1.5 sm:gap-2">
+        <div className="grid aspect-square grid-cols-12 grid-rows-4 gap-1.5 sm:gap-2">
           {fotoKelas.map((f) => (
             <div key={f.alt} className={cn("relative overflow-hidden", f.kotak)}>
               <Image
@@ -65,7 +61,7 @@ export function Hero() {
                 fetchPriority={f.utama ? "high" : undefined}
                 loading={f.utama ? undefined : "eager"}
                 sizes={f.utama ? "(min-width: 1024px) 410px, 75vw" : "(min-width: 1024px) 270px, 50vw"}
-                className={cn("object-cover", f.posisi ?? "object-[50%_75%]")}
+                className={cn("object-cover", f.posisi)}
               />
             </div>
           ))}
