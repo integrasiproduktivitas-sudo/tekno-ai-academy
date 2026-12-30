@@ -19,7 +19,7 @@ export const situs = {
 
   whatsapp: "https://wa.me/628138298543",
   whatsappTampil: "+62 813-8298-543",
-  email: "linkproductive@gmail.com",
+  email: "integrasiproduktivitas@gmail.com",
   /** Contoh: "Senin sampai Jumat, 09.00 sampai 17.00 WIB" */
   jamLayanan: PERLU_DIISI as string,
 
